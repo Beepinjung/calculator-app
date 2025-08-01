@@ -1,0 +1,125 @@
+:root {
+    --primary-color: #1e88e5;
+    --secondary-color: #0d47a1;
+    --text-color: #333;
+    --light-text: #f5f5f5;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.weather-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.search-box {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 30px 0 0 30px;
+    font-size: 16px;
+    outline: none;
+    box-shadow: var(--shadow);
+}
+
+.search-btn {
+    padding: 15px 20px;
+    border: none;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 0 30px 30px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow);
+}
+
+.search-btn:hover {
+    background: var(--secondary-color);
+}
+
+.weather-card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.city {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--text-color);
+}
+
+.date {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.temp {
+    font-size: 60px;
+    font-weight: 700;
+    margin: 20px 0;
+    color: var(--text-color);
+}
+
+.weather {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: var(--text-color);
+    text-transform: capitalize;
+}
+
+.hi-low {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.detail-item i {
+    color: var(--primary-color);
+    font-size: 20px;
+}
+
+@media (max-width: 480px) {
+    .weather-card {
+        padding: 20px;
+    }
+    
+    .temp {
+        font-size: 50px;
+    }
+}
